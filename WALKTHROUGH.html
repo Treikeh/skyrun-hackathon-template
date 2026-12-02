@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reimagine Sky Run · SPD305 Game Production 2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f8f7f4;
+      --paper-raised: #ffffff;
+      --paper-tint: #efede8;
+      --ink: #191817;
+      --ink-soft: #4d4a45;
+      --ink-muted: #6e6a63;
+      --rule: #dfdcd5;
+      --rule-strong: #c8c3b9;
+      --accent: #0c6fd6;
+      --accent-dark: #0953a3;
+      --accent-soft: #e6f2ff;
+      --sky-top: #0b63d4;
+      --sky-mid: #2b94f4;
+      --sky-low: #84cdff;
+      --code-bg: #171a21;
+      --code-ink: #e4ecfa;
+      --font-display: "Source Serif 4", Georgia, serif;
+      --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      --font-mono: "IBM Plex Mono", Consolas, monospace;
+      --bar-h: 54px;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.68;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    /* Sticky Masthead Bar */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      height: var(--bar-h);
+      background: rgba(248, 247, 244, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--rule);
+    }
+    .top-bar-inner {
+      max-width: 1120px;
+      height: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .masthead-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .masthead-date {
+      font-weight: 400;
+      color: var(--ink-muted);
+    }
+    @media (max-width: 600px) {
+      .masthead-date { display: none; }
+    }
+    .progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--ink-soft);
+      font-variant-numeric: tabular-nums;
+    }
+    .progress-track {
+      width: 112px;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--rule);
+      overflow: hidden;
+    }
+    .progress-fill {
+      width: 0%;
+      height: 100%;
+      background: var(--accent);
+      border-radius: 999px;
+      transition: transform 0.25s ease;
+      transform-origin: left center;
+    }
+
+    /* Full-Width Sky Banner (One Bright Moment) */
+    .sky-banner {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(178deg, var(--sky-top) 0%, var(--sky-mid) 58%, var(--sky-low) 100%);
+      border-bottom: 1px solid rgba(9, 83, 163, 0.25);
+      color: #ffffff;
+    }
+    .sky-banner-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 56px 24px 64px;
+    }
+    .sky-course {
+      font-size: 14px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.88);
+      margin-bottom: 10px;
+    }
+    .sky-banner h1 {
+      font-family: var(--font-display);
+      font-size: clamp(38px, 5vw, 54px);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      max-width: 16ch;
+      margin-bottom: 16px;
+      text-shadow: 0 2px 18px rgba(7, 46, 110, 0.24);
+    }
+    .sky-banner p {
+      font-size: 17px;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.94);
+      max-width: 56ch;
+      margin-bottom: 28px;
+    }
+    .banner-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn-primary, .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 22px;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      font-size: 14.5px;
+      font-weight: 600;
+      transition: background-color 0.15s ease, transform 0.15s ease;
+    }
+    .btn-primary {
+      background: #ffffff;
+      color: var(--accent-dark);
+    }
+    .btn-primary:hover { background: #f2f8ff; transform: translateY(-1px); }
+    .btn-ghost {
+      background: rgba(11, 45, 96, 0.24);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+    }
+    .btn-ghost:hover { background: rgba(11, 45, 96, 0.36); }
+    .sky-clouds {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Two-Column Editorial Layout */
+    .layout {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 40px 24px 104px;
+      display: grid;
+      grid-template-columns: 204px minmax(0, 1fr);
+      gap: 56px;
+      align-items: start;
+    }
+
+    /* Mobile / Tablet Horizontal Jump Bar (shown when sidebar is hidden) */
+    .mobile-nav {
+      display: none;
+      background: var(--paper-raised);
+      border-bottom: 1px solid var(--rule);
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .mobile-nav::-webkit-scrollbar { display: none; }
+    .mobile-nav-inner {
+      display: flex;
+      gap: 6px;
+      padding: 10px 16px;
+      width: max-content;
+    }
+    .mobile-nav a {
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      padding: 6px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .mobile-nav a:hover { background: var(--ink); color: #ffffff; border-color: var(--ink); }
+
+    @media (max-width: 880px) {
+      .mobile-nav { display: block; }
+      .layout { grid-template-columns: minmax(0, 1fr); gap: 28px; padding: 28px 20px 80px; }
+      .sidebar { display: none; }
+    }
+
+    /* Fixed-feeling Sticky Sidebar (54px bar + 40px padding = 94px exact) */
+    .sidebar {
+      position: sticky;
+      top: 94px;
+    }
+    .sidebar-heading {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-bottom: 10px;
+      padding-left: 10px;
+    }
+    .nav-list {
+      list-style: none;
+      border-left: 1px solid var(--rule);
+      display: grid;
+      gap: 2px;
+    }
+    .nav-list a {
+      display: block;
+      text-decoration: none;
+      color: var(--ink-soft);
+      font-size: 14px;
+      font-weight: 500;
+      padding: 7px 12px;
+      margin-left: -1px;
+      border-left: 2px solid transparent;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+    .nav-list a:hover {
+      color: var(--ink);
+      border-left-color: var(--accent);
+    }
+
+    /* Editorial Sections */
+    main { max-width: 760px; min-width: 0; width: 100%; }
+    section {
+      padding-bottom: 48px;
+      margin-bottom: 48px;
+      border-bottom: 1px solid var(--rule);
+      scroll-margin-top: 76px;
+      min-width: 0;
+    }
+    section:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .sec-num {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--accent-dark);
+      flex-shrink: 0;
+    }
+    h2 {
+      font-family: var(--font-display);
+      font-size: clamp(23px, 4vw, 28px);
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      line-height: 1.2;
+    }
+    .sec-lede {
+      color: var(--ink-soft);
+      font-size: 15.5px;
+      max-width: 64ch;
+      margin-bottom: 24px;
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      background: var(--paper-tint);
+      color: var(--ink);
+      padding: 2px 6px;
+      border-radius: 5px;
+      border: 1px solid var(--rule);
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    /* Section 1: Open Ledger Checklist (No Card Wall) */
+    .ledger {
+      border-top: 1px solid var(--rule);
+    }
+    .ledger-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 16px 4px;
+      border-bottom: 1px solid var(--rule);
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+    .ledger-row:hover { background: rgba(25, 24, 23, 0.025); }
+    .ledger-row input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin-top: 3px;
+      accent-color: var(--accent);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+    .ledger-row > div { min-width: 0; flex: 1; }
+    .ledger-row > div > strong {
+      display: block;
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+    .ledger-row span {
+      font-size: 14.5px;
+      color: var(--ink-soft);
+    }
+    .ledger-row span strong {
+      display: inline;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .ledger-row.done > div > strong {
+      text-decoration: line-through;
+      color: var(--ink-muted);
+    }
+    .ledger-row.done span { color: var(--ink-muted); }
+
+    /* Media Presentation (Matted Paper Frame) */
+    .figure-frame {
+      margin-top: 28px;
+      background: var(--paper-raised);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius-md);
+      padding: 16px;
+    }
+    .figure-frame img, .figure-frame video {
+      display: block;
+      max-width: 100%;
+      margin: 0 auto;
+      border-radius: var(--radius-sm);
+    }
+    .figure-frame video.portrait { width: 100%; max-width: 320px; height: auto; max-height: 70vh; }
+    .figure-caption {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      text-align: center;
+      margin-top: 12px;
+    }
+
+    /* Section 2: Controls Split (Rule-Divided, Not Boxed) */
+    .controls-split {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 32px;
+      padding-top: 4px;
+    }
+    .control-col h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--ink);
+    }
+    .control-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      font-size: 14.5px;
+      color: var(--ink-soft);
+    }
+    .control-list strong { color: var(--ink); }
+    .keys {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    kbd {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 32px;
+      height: 30px;
+      padding: 0 9px;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 500;
+      background: var(--paper-raised);
+      color: var(--ink);
+      border: 1px solid var(--rule-strong);
+      border-bottom-width: 2px;
+      border-radius: 6px;
+    }
+
+    /* Section 3: Scene Tree & Side-by-Side Figures */
+    .tree {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      line-height: 1.7;
+      background: var(--code-bg);
+      color: var(--code-ink);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      overflow-x: auto;
+      white-space: pre;
+    }
+    .media-pair {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      align-items: start;
+    }
+    .media-pair figure { margin: 0; }
+    .media-pair img { width: 100%; height: auto; object-fit: contain; }
+
+    /* Section 4: Structured 2-Column Recipe Rows (High Scannability) */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .filter-btn {
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 600;
+      min-height: 38px;
+      padding: 0 15px;
+      border-radius: 999px;
+      border: 1px solid var(--rule-strong);
+      background: var(--paper-raised);
+      color: var(--ink-soft);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .filter-btn:hover { color: var(--ink); border-color: var(--ink); }
+    .filter-btn.active {
+      background: var(--ink);
+      color: #ffffff;
+      border-color: var(--ink);
+    }
+    .recipe-list {
+      border-top: 1px solid var(--rule-strong);
+    }
+    .recipe-item {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--rule);
+      display: grid;
+      grid-template-columns: 210px minmax(0, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 680px) {
+      .recipe-item { grid-template-columns: 1fr; gap: 12px; }
+    }
+    .recipe-item.hidden { display: none; }
+    .recipe-meta {
+      display: grid;
+      gap: 6px;
+    }
+    .recipe-item h3 {
+      font-size: 16.5px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+    .recipe-cat {
+      display: inline-block;
+      width: fit-content;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+    }
+    .recipe-cat.visual { background: #f3e8ff; color: #6b21a8; }
+    .recipe-cat.ui { background: #e3f5ec; color: #0f6b42; }
+    .recipe-detail {
+      display: grid;
+      gap: 10px;
+      min-width: 0;
+    }
+    .recipe-path {
+      display: block;
+      width: fit-content;
+      max-width: 100%;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 500;
+      background: var(--paper-raised);
+      color: var(--ink);
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--rule-strong);
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    .recipe-points {
+      list-style: none;
+      display: grid;
+      gap: 6px;
+      font-size: 14.5px;
+      color: var(--ink-soft);
+    }
+    .recipe-points li {
+      position: relative;
+      padding-left: 16px;
+    }
+    .recipe-points li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--accent-dark);
+      font-weight: 700;
+    }
+
+    /* Section 5: Theme Specimens */
+    .specimen-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+    }
+    .specimen {
+      background: var(--paper-raised);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+    .specimen-bar {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      height: 52px;
+    }
+    .specimen-body { padding: 14px 16px 16px; }
+    .specimen-body h3 {
+      font-family: var(--font-mono);
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .specimen-body p {
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      line-height: 1.55;
+    }
+
+    /* Section 6: Export Steps & Budget Notes */
+    .export-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+    }
+    .export-col h3 {
+      font-size: 15.5px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .export-col ol, .export-col ul {
+      padding-left: 20px;
+      display: grid;
+      gap: 8px;
+      font-size: 14.5px;
+      color: var(--ink-soft);
+    }
+    .export-col strong { color: var(--ink); }
+
+    /* Section 7: Troubleshooting Accordion */
+    .faq-list { border-top: 1px solid var(--rule); }
+    details {
+      border-bottom: 1px solid var(--rule);
+      padding: 16px 0;
+    }
+    summary {
+      font-weight: 600;
+      font-size: 15.5px;
+      color: var(--ink);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: "+";
+      font-family: var(--font-mono);
+      font-size: 18px;
+      color: var(--accent-dark);
+      flex-shrink: 0;
+    }
+    details[open] summary::after { content: "−"; }
+    details p {
+      color: var(--ink-soft);
+      font-size: 14.5px;
+      margin-top: 10px;
+      max-width: 64ch;
+    }
+
+    /* Fine-tuned Mobile Phone Breakpoints (320px - 640px) */
+    @media (max-width: 640px) {
+      body { font-size: 15px; }
+      .top-bar-inner { padding: 0 16px; gap: 10px; }
+      .masthead-meta { font-size: 13.5px; }
+      .progress-track { width: 68px; }
+      .progress-wrap { font-size: 12px; gap: 8px; }
+
+      .sky-banner-inner { padding: 34px 18px 42px; }
+      .sky-banner h1 { font-size: 32px; }
+      .sky-banner p { font-size: 15.5px; margin-bottom: 22px; }
+      .sky-clouds { opacity: 0.45; }
+
+      .layout { padding: 24px 16px 72px; }
+      section { padding-bottom: 36px; margin-bottom: 36px; }
+      .sec-lede { font-size: 14.5px; margin-bottom: 18px; }
+
+      .controls-split,
+      .media-pair,
+      .specimen-grid,
+      .export-grid { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+
+      .figure-frame { padding: 12px; margin-top: 20px; }
+      .tree { font-size: 11.5px; padding: 14px 14px; line-height: 1.6; }
+      .recipe-item { padding: 18px 0; }
+      .filter-bar { gap: 6px; }
+      .filter-btn { font-size: 13px; padding: 0 12px; min-height: 36px; }
+    }
+
+    @media (max-width: 400px) {
+      .banner-actions { flex-direction: column; }
+      .btn-primary, .btn-ghost { width: 100%; justify-content: center; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <div class="masthead-meta">
+        <span>Sky Run Walkthrough</span>
+        <span class="masthead-date">SPD305 · Game Production 2</span>
+      </div>
+      <div class="progress-wrap" aria-live="polite">
+        <span id="progress-label">0 / 5 steps</span>
+        <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="sky-banner">
+    <svg class="sky-clouds" viewBox="0 0 1200 320" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+      <g fill="#ffffff" opacity="0.22">
+        <circle cx="940" cy="78" r="36"/>
+        <circle cx="984" cy="66" r="48"/>
+        <circle cx="1032" cy="80" r="34"/>
+        <rect x="936" y="78" width="98" height="34" rx="17"/>
+      </g>
+      <g fill="#ffffff" opacity="0.42">
+        <circle cx="820" cy="252" r="52"/>
+        <circle cx="882" cy="232" r="66"/>
+        <circle cx="950" cy="244" r="58"/>
+        <circle cx="1020" cy="228" r="74"/>
+        <circle cx="1096" cy="248" r="58"/>
+      </g>
+      <g fill="#ffffff" opacity="0.94">
+        <circle cx="890" cy="296" r="50"/>
+        <circle cx="956" cy="276" r="64"/>
+        <circle cx="1026" cy="286" r="56"/>
+        <circle cx="1092" cy="270" r="68"/>
+        <circle cx="1164" cy="292" r="56"/>
+      </g>
+    </svg>
+    <div class="sky-banner-inner">
+      <div class="sky-course">SPD305 Game Production 2</div>
+      <h1>Reimagine Sky Run</h1>
+      <p>Your starting template for the Sky Run hackathon. Open the project, tune flight feel, swap models, themes, and audio, and export a playable portrait web build.</p>
+      <div class="banner-actions">
+        <a class="btn-primary" href="#quickstart">Quickstart</a>
+        <a class="btn-ghost" href="#remix">Jump to Remix Recipes</a>
+      </div>
+    </div>
+  </div>
+
+  <nav class="mobile-nav" aria-label="Quick section jump">
+    <div class="mobile-nav-inner">
+      <a href="#quickstart">01 Quickstart</a>
+      <a href="#controls">02 Controls</a>
+      <a href="#structure">03 Scene Map</a>
+      <a href="#remix">04 Recipes</a>
+      <a href="#themes">05 Themes</a>
+      <a href="#export">06 Export</a>
+      <a href="#faq">07 Fixes</a>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Section navigation">
+      <div class="sidebar-heading">On this page</div>
+      <ul class="nav-list">
+        <li><a href="#quickstart">01. Quickstart</a></li>
+        <li><a href="#controls">02. Controls</a></li>
+        <li><a href="#structure">03. Scene &amp; Folders</a></li>
+        <li><a href="#remix">04. Remix Recipes</a></li>
+        <li><a href="#themes">05. Example Themes</a></li>
+        <li><a href="#export">06. WebGL Export</a></li>
+        <li><a href="#faq">07. Quick Fixes</a></li>
+      </ul>
+    </aside>
+
+    <main>
+      <!-- 01. QUICKSTART -->
+      <section id="quickstart">
+        <div class="sec-head">
+          <span class="sec-num">01</span>
+          <h2>Quickstart</h2>
+        </div>
+        <p class="sec-lede">Follow these five steps to open the template, preview in portrait, and fly your first lap. Your checklist progress saves automatically.</p>
+
+        <div class="ledger" id="checklist">
+          <label class="ledger-row">
+            <input type="checkbox" data-step="1">
+            <div>
+              <strong>Open with Unity 6000.0.59f2 (WebGL module installed)</strong>
+              <span>In Unity Hub, verify that <code>6000.0.59f2</code> includes <strong>WebGL Build Support</strong> and click <strong>Add project from disk</strong> to select the template folder.</span>
+            </div>
+          </label>
+          <label class="ledger-row">
+            <input type="checkbox" data-step="2">
+            <div>
+              <strong>Open the main scene</strong>
+              <span>In the Project window, double-click <code>Assets/Scenes/SkyRun_Main.unity</code>.</span>
+            </div>
+          </label>
+          <label class="ledger-row">
+            <input type="checkbox" data-step="3">
+            <div>
+              <strong>Preview in Portrait (9:16)</strong>
+              <span>In the <strong>Game</strong> tab dropdown, add <code>1080 × 1920</code> (or switch the tab from <code>Game</code> to <code>Simulator</code> to preview inside an iPhone or Android frame).</span>
+            </div>
+          </label>
+          <label class="ledger-row">
+            <input type="checkbox" data-step="4">
+            <div>
+              <strong>Run the Theme &amp; Audio setup helper</strong>
+              <span>Click <code>SkyRun &gt; Setup Hackathon Theme Presets &amp; Audio Manager</code> in the top menu bar, then press <code>Ctrl+S</code> to save.</span>
+            </div>
+          </label>
+          <label class="ledger-row">
+            <input type="checkbox" data-step="5">
+            <div>
+              <strong>Press Play and fly one lap</strong>
+              <span>Try steering, holding Boost, collecting coins, using a powerup, and respawning with <code>R</code> before you start customizing.</span>
+            </div>
+          </label>
+        </div>
+
+        <div class="figure-frame">
+          <video class="portrait" src="media/01-portrait-gameplay.mp4" controls playsinline muted loop></video>
+          <div class="figure-caption">Portrait 9:16 gameplay showing touch boost, powerup orb, coin arcs, and glowing checkpoint rings.</div>
+        </div>
+      </section>
+
+      <!-- 02. CONTROLS -->
+      <section id="controls">
+        <div class="sec-head">
+          <span class="sec-num">02</span>
+          <h2>Controls at a Glance</h2>
+        </div>
+        <p class="sec-lede">Both mobile touch and desktop keyboard controls work out of the box.</p>
+
+        <div class="controls-split">
+          <div class="control-col">
+            <h3>Mobile / Touch (Portrait)</h3>
+            <ul class="control-list">
+              <li><strong>Steer:</strong> Drag anywhere on the screen with your thumb.</li>
+              <li><strong>Boost:</strong> Hold the cyan lightning button on the right.</li>
+              <li><strong>Use Powerup:</strong> Tap the bottom-right Powerup orb.</li>
+            </ul>
+          </div>
+          <div class="control-col">
+            <h3>Desktop / Editor Testing</h3>
+            <div class="keys">
+              <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>
+              <kbd>Shift</kbd><kbd>E</kbd><kbd>R</kbd>
+            </div>
+            <p class="control-list">Steer with <code>WASD</code> or Arrow keys, hold <code>Shift</code> or <code>Space</code> to boost, press <code>E</code> or Right-Click for powerups, and press <code>R</code> to respawn.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03. STRUCTURE -->
+      <section id="structure">
+        <div class="sec-head">
+          <span class="sec-num">03</span>
+          <h2>Scene &amp; Folder Map</h2>
+        </div>
+        <p class="sec-lede">Everything is pre-placed in <code>Assets/Scenes/SkyRun_Main.unity</code> and organized cleanly under <code>Assets/</code>.</p>
+
+        <div class="tree">SkyRun_Main.unity
+├── SkyRun_ComplexCircuitRoot
+│   ├── SkyRunTrack             (Spline path, corridor width, lap settings)
+│   ├── CheckpointGates         (Glowing hologram rings)
+│   ├── RouteChevrons           (Overhead directional turn arrows)
+│   ├── CloudCorridorBanks      (Sculpted clouds + distance culling)
+│   ├── TrackPickups            (Gold coin arcs + powerup nodes)
+│   ├── TrackZones              (Boost Pads, Slipstreams, Wind Tunnels, Turbulence)
+│   └── PlayerCharacter         (Flight feel, Visual model, Shield &amp; Flame FX)
+├── SkyRun_TestUI               (Portrait HUD, Boost &amp; Powerup buttons, FPS Counter)
+├── SkyRun_ThemeApplier         (Color theme switcher)
+└── SkyRun_AudioManager         (Drag-and-drop music &amp; sound effects)</div>
+
+        <div class="figure-frame">
+          <div class="media-pair">
+            <figure>
+              <img src="media/02-hierarchy-inspector-1.png" alt="SkyRun_Main.unity Scene Hierarchy">
+              <figcaption class="figure-caption">Clean scene hierarchy in SkyRun_Main.unity</figcaption>
+            </figure>
+            <figure>
+              <img src="media/02-hierarchy-inspector-2.png" alt="PlayerCharacter Inspector Parameters">
+              <figcaption class="figure-caption">Editable flight and camera parameters in the Inspector</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04. REMIX RECIPES -->
+      <section id="remix">
+        <div class="sec-head">
+          <span class="sec-num">04</span>
+          <h2>Remix Recipes</h2>
+        </div>
+        <p class="sec-lede">Filter by category to find the exact object and Inspector fields for each change.</p>
+
+        <div class="filter-bar" id="recipe-tabs" role="tablist" aria-label="Recipe categories">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-btn" data-filter="gameplay" role="tab" aria-selected="false">Gameplay</button>
+          <button type="button" class="filter-btn" data-filter="visual" role="tab" aria-selected="false">Visuals &amp; Audio</button>
+          <button type="button" class="filter-btn" data-filter="ui" role="tab" aria-selected="false">UI &amp; Controls</button>
+        </div>
+
+        <div class="recipe-list">
+          <article class="recipe-item" data-category="gameplay">
+            <div class="recipe-meta">
+              <span class="recipe-cat">Gameplay</span>
+              <h3>Tune Speed &amp; Flight Feel</h3>
+            </div>
+            <div class="recipe-detail">
+              <div class="recipe-path">PlayerCharacter → SkyRunFlightController</div>
+              <ul class="recipe-points">
+                <li>Raise <code>Base Speed</code> and <code>Boost Speed</code> for faster pacing.</li>
+                <li>Adjust <code>Lateral Speed</code>, <code>Max Bank Angle</code>, and <code>Boost Fov</code> for snappier dodging and speed feel.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="recipe-item" data-category="gameplay">
+            <div class="recipe-meta">
+              <span class="recipe-cat">Gameplay</span>
+              <h3>Reshape the Track &amp; Laps</h3>
+            </div>
+            <div class="recipe-detail">
+              <div class="recipe-path">SkyRunTrack → SplineComputer &amp; TrackProgressManager</div>
+              <ul class="recipe-points">
+                <li>Click <strong>Edit</strong> on <code>SplineComputer</code> to drag track curves directly in Scene View.</li>
+                <li>Set <code>Total Laps</code> (try <code>1</code> for short quick-play runs) on <code>TrackProgressManager</code>.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="recipe-item" data-category="gameplay">
+            <div class="recipe-meta">
+              <span class="recipe-cat">Gameplay</span>
+              <h3>Edit Coins, Powerups &amp; Zones</h3>
+            </div>
+            <div class="recipe-detail">
+              <div class="recipe-path">TrackPickups / TrackZones → PickupNode / TrackZone</div>
+              <ul class="recipe-points">
+                <li>Move or duplicate coins and powerups along the route.</li>
+                <li>Tune <code>Speed Delta</code> and <code>Turbulence Intensity</code> on any Boost, Slipstream, Wind Tunnel, or Turbulence zone.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="recipe-item" data-category="visual">
+            <div class="recipe-meta">
+              <span class="recipe-cat visual">Visuals &amp; Audio</span>
+              <h3>Swap the Player Aircraft</h3>
+            </div>
+            <div class="recipe-detail">
+              <div class="recipe-path">PlayerCharacter → Visual</div>
+              <ul class="recipe-points">
+                <li>Hide <code>Tiger_Plane_Visual</code> and drag any 3D model inside <code>Visual</code>.</li>
+                <li>Point the nose along the blue <code>+Z</code> arrow so banking and pitching align naturally.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="recipe-item" data-category="visual">
+            <div class="recipe-meta">
+              <span class="recipe-cat visual">Visuals &amp; Audio</span>
+              <h3>Add Music &amp; Sound Effects</h3>
+            </div>
+            <div class="recipe-detail">
+              <div class="recipe-path">SkyRun_AudioManager → SkyRunAudioManager</div>
+              <ul class="recipe-points">
+                <li>Drop any <code>.mp3</code>, <code>.ogg</code>, or <code>.wav</code> clip into <code>Background Music</code>, <code>Coin</code>, <code>Ring Pass</code>, or <code>Boost Pad</code>.</li>
+                <li>Empty slots stay silent automatically.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="recipe-item" data-category="ui">
+            <div class="recipe-meta">
+              <span class="recipe-cat ui">UI &amp; Controls</span>
+              <h3>Customize HUD &amp; Thumb Reach</h3>
+            </div>
+            <div class="recipe-detail">
+              <div class="recipe-path">SkyRun_TestUI → SkyRun_PlaceholderRaceHud</div>
+              <ul class="recipe-points">
+                <li>Move or resize <code>TouchBoostButton</code> and <code>PowerupSlot</code> for comfortable one-handed reach.</li>
+                <li>Swap powerup icons or preview desktop vs mobile layout on <code>SkyRunPlatformUiSwitcher</code>.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 05. EXAMPLE THEMES -->
+      <section id="themes">
+        <div class="sec-head">
+          <span class="sec-num">05</span>
+          <h2>Example Color Themes</h2>
+        </div>
+        <p class="sec-lede">Three starter theme presets live in <code>Assets/Themes/</code> as inspiration to show how quickly the mood of the sky, clouds, and markers can change. Select <code>SkyRun_ThemeApplier</code>, drag any preset into <strong>Active Theme</strong>, or duplicate one to build your own palette.</p>
+
+        <div class="specimen-grid">
+          <div class="specimen">
+            <div class="specimen-bar" aria-hidden="true">
+              <div style="background:#1a7ae8"></div>
+              <div style="background:#a8d9ff"></div>
+              <div style="background:#ffffff"></div>
+              <div style="background:#0fdbf0"></div>
+              <div style="background:#ff8f0f"></div>
+            </div>
+            <div class="specimen-body">
+              <h3>Theme_01_DefaultSky</h3>
+              <p>Daytime blue sky, crisp white cumulus clouds, electric cyan gates, and amber chevrons.</p>
+            </div>
+          </div>
+
+          <div class="specimen">
+            <div class="specimen-bar" aria-hidden="true">
+              <div style="background:#0a0a24"></div>
+              <div style="background:#3d1a61"></div>
+              <div style="background:#523d94"></div>
+              <div style="background:#1af2ff"></div>
+              <div style="background:#ff33ad"></div>
+            </div>
+            <div class="specimen-body">
+              <h3>Theme_02_NeonNight</h3>
+              <p>Deep midnight sky, twilight violet clouds with magenta rim light, and neon cyan/pink markers.</p>
+            </div>
+          </div>
+
+          <div class="specimen">
+            <div class="specimen-bar" aria-hidden="true">
+              <div style="background:#5c3385"></div>
+              <div style="background:#ffa885"></div>
+              <div style="background:#fab8bd"></div>
+              <div style="background:#ffdb47"></div>
+              <div style="background:#ff576b"></div>
+            </div>
+            <div class="specimen-body">
+              <h3>Theme_03_SunsetCandy</h3>
+              <p>Twilight violet zenith, warm peach horizon, rose clouds, golden rings, and coral arrows.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06. WEBGL EXPORT -->
+      <section id="export">
+        <div class="sec-head">
+          <span class="sec-num">06</span>
+          <h2>Export Portrait WebGL</h2>
+        </div>
+        <p class="sec-lede">The project is preconfigured with the <code>SkyRunPortrait</code> template (540 × 960, Brotli compression, and Decompression Fallback).</p>
+
+        <div class="export-grid">
+          <div class="export-col">
+            <h3>Build Steps</h3>
+            <ol>
+              <li>Open <code>File &gt; Build Profiles</code> and select <strong>Web</strong>.</li>
+              <li>Confirm only <code>Assets/Scenes/SkyRun_Main.unity</code> is checked.</li>
+              <li>Click <strong>Build</strong> and choose a fresh empty folder.</li>
+              <li>Verify the exported folder stays <strong>under 50 MB</strong> (aim for under 30 MB).</li>
+            </ol>
+          </div>
+          <div class="export-col">
+            <h3>Keep Your Build Small</h3>
+            <ul>
+              <li>Cap custom textures at <code>512px</code> or <code>1024px</code> Max Size.</li>
+              <li>Use <code>.mp3</code> or <code>.ogg</code> for music instead of large uncompressed <code>.wav</code> files.</li>
+              <li>Turn off <code>Show Fps</code> on <code>SkyRun_FpsCounter</code> before your final demo build.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="figure-frame">
+          <img src="media/04-webgl-build.png" alt="Unity File > Build Profiles window with Web selected">
+          <div class="figure-caption">Preconfigured with SkyRunPortrait template and Brotli compression.</div>
+        </div>
+      </section>
+
+      <!-- 07. FAQ -->
+      <section id="faq">
+        <div class="sec-head">
+          <span class="sec-num">07</span>
+          <h2>Quick Troubleshooting</h2>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary>I don't see the mobile Boost button in Unity's Game View.</summary>
+            <p>The HUD hides touch-only buttons in landscape desktop view. Switch your Game View aspect ratio to Portrait (<code>1080 × 1920</code>), or select <code>SkyRun_TestUI</code> and set <code>SkyRunPlatformUiSwitcher &gt; Mode</code> to <code>ForceMobile</code>.</p>
+          </details>
+          <details>
+            <summary>My WebGL build is larger than 50 MB.</summary>
+            <p>Check any new textures or audio files you imported. Set large textures to <strong>Max Size</strong> <code>512</code> or <code>1024</code>, and make sure unused asset packs were not placed inside <code>Resources/</code> or <code>StreamingAssets/</code>.</p>
+          </details>
+          <details>
+            <summary>My new aircraft model faces the wrong way.</summary>
+            <p>Select your model inside <code>PlayerCharacter/Visual</code> and rotate its <strong>Y Rotation</strong> by <code>180</code> (or <code>90</code> / <code>-90</code>) so the nose points along the blue <code>+Z</code> arrow.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    // Interactive checklist with localStorage persistence
+    const boxes = Array.from(document.querySelectorAll('#checklist input[type="checkbox"]'));
+    const fill = document.getElementById('progress-fill');
+    const label = document.getElementById('progress-label');
+
+    function updateProgress() {
+      let done = 0;
+      boxes.forEach((b) => {
+        const key = 'skyrun_step_' + b.dataset.step;
+        localStorage.setItem(key, b.checked ? '1' : '0');
+        b.closest('.ledger-row').classList.toggle('done', b.checked);
+        if (b.checked) done++;
+      });
+      fill.style.width = '100%';
+      fill.style.transform = 'scaleX(' + (done / boxes.length) + ')';
+      label.textContent = done + ' / ' + boxes.length + ' steps';
+    }
+
+    boxes.forEach((b) => {
+      if (localStorage.getItem('skyrun_step_' + b.dataset.step) === '1') b.checked = true;
+      b.addEventListener('change', updateProgress);
+    });
+    updateProgress();
+
+    // Remix recipe category filter tabs
+    const tabBtns = Array.from(document.querySelectorAll('#recipe-tabs .filter-btn'));
+    const recipeItems = Array.from(document.querySelectorAll('.recipe-item'));
+    tabBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach((b) => {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+        const filter = btn.dataset.filter;
+        recipeItems.forEach((item) => {
+          item.classList.toggle('hidden', filter !== 'all' && item.dataset.category !== filter);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
