@@ -165,8 +165,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 1
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -643,8 +641,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 22
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -6110,8 +6106,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 37
-  isAuthoritative: 1
   category: 2
   powerupType: 3
   collectableValue: 1
@@ -6534,8 +6528,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 39
-  isAuthoritative: 1
   category: 2
   powerupType: 6
   collectableValue: 1
@@ -6702,8 +6694,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 8
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -7730,8 +7720,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 7
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -9027,8 +9015,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 5
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -9468,8 +9454,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 24
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -9550,8 +9534,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 29
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -10236,8 +10218,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 13
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -10442,8 +10422,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 15
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -15772,7 +15750,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &324223714
 Transform:
   m_ObjectHideFlags: 0
@@ -17585,6 +17563,63 @@ Transform:
   - {fileID: 714091942}
   m_Father: {fileID: 1245956557}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &439617267
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1890037017}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 55557191287c1f5469444db7fdb9bd5f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.03
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 55557191287c1f5469444db7fdb9bd5f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.63
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 55557191287c1f5469444db7fdb9bd5f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 55557191287c1f5469444db7fdb9bd5f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 55557191287c1f5469444db7fdb9bd5f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 55557191287c1f5469444db7fdb9bd5f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.49999997
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 55557191287c1f5469444db7fdb9bd5f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 55557191287c1f5469444db7fdb9bd5f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 55557191287c1f5469444db7fdb9bd5f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 55557191287c1f5469444db7fdb9bd5f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 55557191287c1f5469444db7fdb9bd5f, type: 3}
+      propertyPath: m_Name
+      value: CAR REMIX 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 55557191287c1f5469444db7fdb9bd5f, type: 3}
 --- !u!1 &440359099
 GameObject:
   m_ObjectHideFlags: 0
@@ -17754,8 +17789,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 21
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -17836,8 +17869,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 16
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -18090,8 +18121,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 10
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -19015,8 +19044,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 36
-  isAuthoritative: 1
   category: 2
   powerupType: 1
   collectableValue: 1
@@ -19097,8 +19124,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 26
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -20130,6 +20155,11 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 566843525}
   m_Mesh: {fileID: 4300000, guid: 65317b729016d0d43932b17b76637c17, type: 2}
+--- !u!4 &567900111 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 55557191287c1f5469444db7fdb9bd5f, type: 3}
+  m_PrefabInstance: {fileID: 439617267}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &568971431
 GameObject:
   m_ObjectHideFlags: 0
@@ -20769,8 +20799,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 34
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -21563,8 +21591,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 3
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -22004,8 +22030,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 41
-  isAuthoritative: 1
   category: 2
   powerupType: 3
   collectableValue: 1
@@ -22420,7 +22444,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   track: {fileID: 1371882567}
-  racerIdentity: {fileID: 0}
   visualModel: {fileID: 1890037017}
   followCamera: {fileID: 448596117}
   baseSpeed: 48
@@ -22455,7 +22478,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0fc06c8e57d039d4fb9661c5910325e3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  racerIdentity: {fileID: 669385574}
   shieldVisualRoot: {fileID: 1130943108}
   afterburnerVisualRoot: {fileID: 1101658030}
   shieldDuration: 6
@@ -23134,8 +23156,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 9
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -23216,8 +23236,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 19
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -29430,8 +29448,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 31
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -32164,8 +32180,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 25
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -32904,8 +32918,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 27
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -34355,8 +34367,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 11
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -34775,8 +34785,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 4
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -34857,8 +34865,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 18
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -35405,8 +35411,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 30
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -40287,8 +40291,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 40
-  isAuthoritative: 1
   category: 2
   powerupType: 1
   collectableValue: 1
@@ -42538,8 +42540,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 12
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -42620,8 +42620,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 28
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -43113,10 +43111,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 73d01f5b568b2c64b8c5896dc0afb8d7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  isAuthoritative: 1
   track: {fileID: 1371882567}
-  initialRacers:
-  - {fileID: 669385574}
+  playerTransform: {fileID: 0}
   gates:
   - {fileID: 1924533980}
   - {fileID: 1925200324}
@@ -43134,7 +43130,7 @@ MonoBehaviour:
   - {fileID: 1485328598}
   totalLaps: 3
   autoStartRun: 1
-  progressSampleInterval: 0.2
+  wrongWayCheckInterval: 0.25
   wrongWayDotThreshold: -0.25
   enableDebugRespawnKey: 1
 --- !u!114 &1371882569
@@ -50519,8 +50515,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 20
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -50842,7 +50836,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c502ce040f90b0e438dbec679c5da742, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  localRacerId: 0
   lapText: {fileID: 132916633}
   rankText: {fileID: 136043905}
   coinsText: {fileID: 779362711}
@@ -52443,8 +52436,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 14
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -53039,8 +53030,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 6
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -60201,8 +60190,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 32
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -60963,8 +60950,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 17
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -61586,8 +61571,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 23
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -62220,8 +62203,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 38
-  isAuthoritative: 1
   category: 2
   powerupType: 2
   collectableValue: 1
@@ -62437,7 +62418,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d70616938e99db448849afef99f40c15, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  localRacerId: 0
   backgroundMusic: {fileID: 0}
   musicVolume: 0.45
   coinCollectClip: {fileID: 0}
@@ -63895,8 +63875,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 33
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -69465,6 +69443,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 324223714}
+  - {fileID: 567900111}
   m_Father: {fileID: 669385569}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1891516437
@@ -69668,8 +69647,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 35
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
@@ -72215,8 +72192,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5c42a7ae8d3830468af423b467c87db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nodeId: 2
-  isAuthoritative: 1
   category: 0
   powerupType: 0
   collectableValue: 1
