@@ -21,6 +21,7 @@ namespace SkyRun.UI
         [SerializeField] private TMP_Text statusText;
         [SerializeField] private GameObject statusContainer;
         [SerializeField] private GameObject wrongWayBanner;
+        [SerializeField] private GameObject logo;
 
         [Header("Powerup Icon Sprites")]
         [SerializeField] private Sprite shieldIcon;
