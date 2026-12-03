@@ -28,7 +28,7 @@ Material:
     - _HorizonExponent: 2
     m_Colors:
     - _BottomColor: {r: 0.56, g: 0.8, b: 0.96, a: 1}
-    - _HorizonColor: {r: 0.66, g: 0.86, b: 1, a: 1}
-    - _TopColor: {r: 0.1, g: 0.48, b: 0.92, a: 1}
+    - _HorizonColor: {r: 0.35700244, g: 0.59678173, b: 0.7660377, a: 1}
+    - _TopColor: {r: 0.12121739, g: 0.45900247, b: 0.85660374, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
