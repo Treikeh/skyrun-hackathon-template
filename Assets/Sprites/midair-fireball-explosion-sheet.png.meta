@@ -1,0 +1,958 @@
+fileFormatVersion: 2
+guid: ce4fbe1658fd5f0448cbfa3ce573c78a
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2240
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3bebfaf648dedd47b02354f60538396
+      internalID: 1810303660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 2240
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c70cf84266d3a6f43b8a065f570cbc93
+      internalID: -1693193560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 2240
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 646089942cfdf304492f1a0f0d32b66d
+      internalID: -562618248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 2240
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 510a41aa4db07dd4abd85e0b81b932d6
+      internalID: -1152911385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 2240
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50db1f3f397ee634293f48a294361fa8
+      internalID: 927600913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 2280
+        y: 2240
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce1a48e0e20a82a41a3aac3fae4c3399
+      internalID: 1735315941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 2736
+        y: 2240
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42ebb1bc4343c794da4663008f0ae74c
+      internalID: 1506910481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1792
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef225b3647ddd7d40b29a1d6d4ee5f5d
+      internalID: 1854040671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1792
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: febd43da9034284459527bf8ff40c414
+      internalID: -1807000140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 1792
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17823d790ba6d5d4c8f5b740474e432f
+      internalID: 1160016149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 1792
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e000b5148cc7f5b43bc4fd8a64ea22da
+      internalID: 192192535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 1792
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32161720083d8b94a8de7d2fd0f15b52
+      internalID: 325390416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 2280
+        y: 1792
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d471e20775d74c84b935f2e53fe09ba7
+      internalID: 767790058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 2736
+        y: 1792
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 362e6f25b5dd1634fbacfffc55d058dc
+      internalID: 916225442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1344
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84fc089358357aa4ca49e6875439aa0a
+      internalID: -1677534748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1344
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38028118028131544a8e1618895b682e
+      internalID: -2146071445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 1344
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b512a2d2da6922e4f93818d3389c3eac
+      internalID: 285661074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 1344
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be437caa7999e3f4e954b339bc49aac2
+      internalID: -252613243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 1344
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40d4635cfab100941a5bc9331935bab6
+      internalID: -1902664329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_19
+      rect:
+        serializedVersion: 2
+        x: 2280
+        y: 1344
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78cc38dac02d07e48b1f25c6533711c9
+      internalID: -1848337534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_20
+      rect:
+        serializedVersion: 2
+        x: 2736
+        y: 1344
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5928d6edb2d2f974b98810a1f9581377
+      internalID: -1902928310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9bee81fbb8281a408285fd05c187989
+      internalID: -1169498070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_22
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 896
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04a68e8d501a8734882a6fc755939e32
+      internalID: -708463584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_23
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 896
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81312383a2b3633448cab47c34d64ed5
+      internalID: 1874096597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_24
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 896
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a2d556658ce621439f1a809932ffcb9
+      internalID: 676646133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 896
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc04ad197ce4d7e4fbacc7235c080704
+      internalID: 1400242094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_26
+      rect:
+        serializedVersion: 2
+        x: 2280
+        y: 896
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a231f445b1c974045b297a17c7beed1b
+      internalID: 1395983340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_27
+      rect:
+        serializedVersion: 2
+        x: 2736
+        y: 896
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b274e71179fcaf41b489eeb7424836a
+      internalID: 1054633201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f32b1aa6c85618e4599965d204f89083
+      internalID: -657064018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_29
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 448
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a46d49e066cd6f4080d739112a4702a
+      internalID: -542301749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_30
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 448
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8664e6a8385ea5d4598cbde5b2b22b63
+      internalID: 622429369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_31
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 448
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbaddccbe628a7846984f354500dc156
+      internalID: 1711737593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_32
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 448
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9105959d08b7ea4caa0e38b1703c254
+      internalID: -659267137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_33
+      rect:
+        serializedVersion: 2
+        x: 2280
+        y: 448
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b937bbd6d724cda40b76d649a756d143
+      internalID: -1475404552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_34
+      rect:
+        serializedVersion: 2
+        x: 2736
+        y: 448
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d0c6eba5330eb6439e16264753e28e0
+      internalID: -870880378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: midair-fireball-explosion-sheet_35
+      rect:
+        serializedVersion: 2
+        x: 2736
+        y: 0
+        width: 456
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8627152738c741046b2b4e25223ab49c
+      internalID: -436599417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 541c09a6a4d446f4fb0190fdb4f5f30c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      midair-fireball-explosion-sheet_0: 1810303660
+      midair-fireball-explosion-sheet_1: -1693193560
+      midair-fireball-explosion-sheet_10: 192192535
+      midair-fireball-explosion-sheet_11: 325390416
+      midair-fireball-explosion-sheet_12: 767790058
+      midair-fireball-explosion-sheet_13: 916225442
+      midair-fireball-explosion-sheet_14: -1677534748
+      midair-fireball-explosion-sheet_15: -2146071445
+      midair-fireball-explosion-sheet_16: 285661074
+      midair-fireball-explosion-sheet_17: -252613243
+      midair-fireball-explosion-sheet_18: -1902664329
+      midair-fireball-explosion-sheet_19: -1848337534
+      midair-fireball-explosion-sheet_2: -562618248
+      midair-fireball-explosion-sheet_20: -1902928310
+      midair-fireball-explosion-sheet_21: -1169498070
+      midair-fireball-explosion-sheet_22: -708463584
+      midair-fireball-explosion-sheet_23: 1874096597
+      midair-fireball-explosion-sheet_24: 676646133
+      midair-fireball-explosion-sheet_25: 1400242094
+      midair-fireball-explosion-sheet_26: 1395983340
+      midair-fireball-explosion-sheet_27: 1054633201
+      midair-fireball-explosion-sheet_28: -657064018
+      midair-fireball-explosion-sheet_29: -542301749
+      midair-fireball-explosion-sheet_3: -1152911385
+      midair-fireball-explosion-sheet_30: 622429369
+      midair-fireball-explosion-sheet_31: 1711737593
+      midair-fireball-explosion-sheet_32: -659267137
+      midair-fireball-explosion-sheet_33: -1475404552
+      midair-fireball-explosion-sheet_34: -870880378
+      midair-fireball-explosion-sheet_35: -436599417
+      midair-fireball-explosion-sheet_4: 927600913
+      midair-fireball-explosion-sheet_5: 1735315941
+      midair-fireball-explosion-sheet_6: 1506910481
+      midair-fireball-explosion-sheet_7: 1854040671
+      midair-fireball-explosion-sheet_8: -1807000140
+      midair-fireball-explosion-sheet_9: 1160016149
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

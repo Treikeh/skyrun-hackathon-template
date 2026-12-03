@@ -1,6 +1,7 @@
 using SkyRun.Events;
 using SkyRun.Flight;
 using UnityEngine;
+using UnityEngine.Events;
 
 namespace SkyRun.Pickups
 {
@@ -46,6 +47,7 @@ namespace SkyRun.Pickups
         public SkyRunPowerupType PowerupType => powerupType;
         public bool IsAvailable => isAvailable;
 
+        [SerializeField] public UnityEvent OnPickup;
         private void Awake()
         {
             triggerCollider = GetComponent<Collider>();
@@ -128,6 +130,8 @@ namespace SkyRun.Pickups
         public void Collect()
         {
             if (!isAvailable) return;
+
+            if (OnPickup != null) OnPickup.Invoke();
 
             isAvailable = false;
             if (triggerCollider != null) triggerCollider.enabled = false;
