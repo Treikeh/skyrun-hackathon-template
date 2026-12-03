@@ -25,10 +25,10 @@ Material:
     m_TexEnvs: []
     m_Ints: []
     m_Floats:
-    - _HorizonExponent: 2
+    - _HorizonExponent: 1.18
     m_Colors:
-    - _BottomColor: {r: 0.56, g: 0.8, b: 0.96, a: 1}
-    - _HorizonColor: {r: 0.35700244, g: 0.59678173, b: 0.7660377, a: 1}
-    - _TopColor: {r: 0.12121739, g: 0.45900247, b: 0.85660374, a: 1}
+    - _BottomColor: {r: 0.6676041, g: 0.7986873, b: 0.8867924, a: 1}
+    - _HorizonColor: {r: 0.90188676, g: 0.6347709, b: 0.3862798, a: 1}
+    - _TopColor: {r: 0.93962264, g: 0.89846474, b: 0.04786749, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

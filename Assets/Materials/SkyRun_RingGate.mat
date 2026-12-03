@@ -84,8 +84,8 @@ Material:
     - _UVSec: 0
     - _ZWrite: 1
     m_Colors:
-    - _Color: {r: 0.06, g: 0.86, b: 1, a: 0.92}
+    - _Color: {r: 1, g: 0.066873945, b: 0.058823526, a: 0.92}
     - _EmissionColor: {r: 0.15, g: 1.25, b: 1.5, a: 1}
-    - _RimColor: {r: 0.75, g: 1, b: 1, a: 1}
+    - _RimColor: {r: 1, g: 0.97410065, b: 0.073584795, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

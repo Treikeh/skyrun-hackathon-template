@@ -12,18 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 706fc6b821f62c949a905527d5b4f52d, type: 3}
   m_Name: Theme_01_DefaultSky
   m_EditorClassIdentifier: 
-  skyTopColor: {r: 0.12121739, g: 0.45900247, b: 0.85660374, a: 1}
-  skyHorizonColor: {r: 0.35700244, g: 0.59678173, b: 0.7660377, a: 1}
-  skyBottomColor: {r: 0.56, g: 0.8, b: 0.96, a: 1}
-  fogColor: {r: 0.68, g: 0.85, b: 0.98, a: 1}
-  ambientLight: {r: 0.62, g: 0.72, b: 0.85, a: 1}
+  skyTopColor: {r: 0.93962264, g: 0.89846474, b: 0.04786749, a: 1}
+  skyHorizonColor: {r: 0.90188676, g: 0.6347709, b: 0.3862798, a: 1}
+  skyBottomColor: {r: 0.6676041, g: 0.7986873, b: 0.8867924, a: 1}
+  fogColor: {r: 0.7224564, g: 0.79911196, b: 0.85660374, a: 1}
+  ambientLight: {r: 0.9245283, g: 0.9183016, b: 0.7727661, a: 1}
   sunLightColor: {r: 0.9169811, g: 0.78465897, b: 0.5034745, a: 1}
   cloudTopColor: {r: 0.90188676, g: 0.8757905, b: 0.81510144, a: 1}
   cloudMidColor: {r: 0.87, g: 0.93, b: 0.99, a: 1}
   cloudShadowColor: {r: 0.56, g: 0.72, b: 0.92, a: 1}
   cloudRimColor: {r: 1, g: 0.98, b: 0.92, a: 1}
-  ringColor: {r: 0.06, g: 0.86, b: 1, a: 0.92}
-  ringRimColor: {r: 0.75, g: 1, b: 1, a: 1}
+  ringColor: {r: 1, g: 0.066873945, b: 0.058823526, a: 0.92}
+  ringRimColor: {r: 1, g: 0.97410065, b: 0.073584795, a: 1}
   chevronColor: {r: 1, g: 0.56, b: 0.06, a: 0.94}
   chevronRimColor: {r: 1, g: 0.92, b: 0.55, a: 1}
   coinBaseColor: {r: 1, g: 0.76, b: 0.1, a: 1}
