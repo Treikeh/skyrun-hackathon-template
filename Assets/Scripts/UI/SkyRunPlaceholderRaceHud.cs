@@ -100,7 +100,7 @@ namespace SkyRun.UI
                 float t = Mathf.Clamp01(coinPunchTimer / 0.18f);
                 if (coinPillTransform != null)
                 {
-                    float scale = 1f + Mathf.Sin(t * Mathf.PI) * 0.16f;
+                    float scale = 2.1f + Mathf.Sin(t * Mathf.PI) * 0.16f;
                     coinPillTransform.localScale = new Vector3(scale, scale, 1f);
                 }
                 if (coinsText != null)
