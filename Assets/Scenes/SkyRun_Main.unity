@@ -59448,15 +59448,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d70616938e99db448849afef99f40c15, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  backgroundMusic: {fileID: 0}
+  backgroundMusic: {fileID: 8300000, guid: 5bd013a5cc42b9d45a3b3b6f55b82851, type: 3}
   musicVolume: 0.45
-  coinCollectClip: {fileID: 0}
-  ringPassClip: {fileID: 0}
+  coinCollectClip: {fileID: 8300000, guid: 7ffaf3d02f74a8147b430e6ae8a1c10e, type: 3}
+  ringPassClip: {fileID: 8300000, guid: d26cc49a7898c4e489be5aacd15d54cc, type: 3}
   boostPadClip: {fileID: 0}
   powerupPickupClip: {fileID: 0}
   powerupUseClip: {fileID: 0}
-  lapCompleteClip: {fileID: 0}
-  raceFinishClip: {fileID: 0}
+  lapCompleteClip: {fileID: 8300000, guid: bd158fc14d72d224d91ccb6678510867, type: 3}
+  raceFinishClip: {fileID: 8300000, guid: a7c7d9b2829b96a4591794120558223c, type: 3}
   sfxVolume: 0.85
   sfxSource: {fileID: 0}
   musicSource: {fileID: 0}
